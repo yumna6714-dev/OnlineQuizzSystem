@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "Manage Categories";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Manage Categories</h2>
+
+    <button class="btn btn-success mb-3">
+        Add New Category
+    </button>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>Category ID</th>
+                <th>Category Name</th>
+                <th>Description</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>General Knowledge</td>
+                <td>General knowledge questions</td>
+                <td>
+                    <button class="btn btn-primary btn-sm">Edit</button>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Computer Science</td>
+                <td>Computer related questions</td>
+                <td>
+                    <button class="btn btn-primary btn-sm">Edit</button>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Manage Quizzes";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Manage Quizzes</h2>
+
+    <button class="btn btn-success mb-3">
+        Add New Quiz
+    </button>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>Quiz ID</th>
+                <th>Quiz Title</th>
+                <th>Category</th>
+                <th>Time Limit</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>General Knowledge</td>
+                <td>General</td>
+                <td>10 Minutes</td>
+                <td>
+                    <button class="btn btn-primary btn-sm">Edit</button>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Computer Science</td>
+                <td>Computer</td>
+                <td>15 Minutes</td>
+                <td>
+                    <button class="btn btn-primary btn-sm">Edit</button>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

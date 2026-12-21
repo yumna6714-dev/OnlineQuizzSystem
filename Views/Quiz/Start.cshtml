@@ -1,0 +1,68 @@
+﻿@{
+    ViewData["Title"] = "Start Quiz";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Online Quiz</h2>
+
+    <form asp-controller="Quiz" asp-action="Submit" method="post">
+
+        <input type="hidden" name="QuizId"
+               value="@ViewContext.RouteData.Values["id"]" />
+
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5>Question 1: What is the full form of CPU?</h5>
+                <label><input type="radio" name="Answers[0]" value="Central Processing Unit" /> Central Processing Unit</label><br />
+                <label><input type="radio" name="Answers[0]" value="Computer Personal Unit" /> Computer Personal Unit</label><br />
+                <label><input type="radio" name="Answers[0]" value="Central Program Unit" /> Central Program Unit</label><br />
+                <label><input type="radio" name="Answers[0]" value="Control Processing Unit" /> Control Processing Unit</label>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5>Question 2: Which language is used for ASP.NET Core development?</h5>
+                <label><input type="radio" name="Answers[1]" value="C#" /> C#</label><br />
+                <label><input type="radio" name="Answers[1]" value="HTML" /> HTML</label><br />
+                <label><input type="radio" name="Answers[1]" value="CSS" /> CSS</label><br />
+                <label><input type="radio" name="Answers[1]" value="Photoshop" /> Photoshop</label>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5>Question 3: Which planet is known as the Red Planet?</h5>
+                <label><input type="radio" name="Answers[2]" value="Earth" /> Earth</label><br />
+                <label><input type="radio" name="Answers[2]" value="Mars" /> Mars</label><br />
+                <label><input type="radio" name="Answers[2]" value="Jupiter" /> Jupiter</label><br />
+                <label><input type="radio" name="Answers[2]" value="Venus" /> Venus</label>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5>Question 4: How many days are there in a week?</h5>
+                <label><input type="radio" name="Answers[3]" value="5" /> 5</label><br />
+                <label><input type="radio" name="Answers[3]" value="6" /> 6</label><br />
+                <label><input type="radio" name="Answers[3]" value="7" /> 7</label><br />
+                <label><input type="radio" name="Answers[3]" value="8" /> 8</label>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5>Question 5: Which device is used to input text into a computer?</h5>
+                <label><input type="radio" name="Answers[4]" value="Monitor" /> Monitor</label><br />
+                <label><input type="radio" name="Answers[4]" value="Keyboard" /> Keyboard</label><br />
+                <label><input type="radio" name="Answers[4]" value="Printer" /> Printer</label><br />
+                <label><input type="radio" name="Answers[4]" value="Speaker" /> Speaker</label>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-success btn-lg w-100">
+            Submit Quiz
+        </button>
+
+    </form>
+</div>

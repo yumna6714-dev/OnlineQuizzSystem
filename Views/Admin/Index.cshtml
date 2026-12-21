@@ -1,0 +1,67 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Admin Dashboard</h2>
+
+    <div class="row">
+
+        <div class="col-md-6 mb-3">
+            <div class="card">
+                <div class="card-body text-center">
+                    <h5>Manage Quizzes</h5>
+                    <p>Add and manage quizzes.</p>
+                    <a asp-controller="Admin"
+                       asp-action="ManageQuizzes"
+                       class="btn btn-primary">
+                        Manage Quizzes
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <div class="card">
+                <div class="card-body text-center">
+                    <h5>Manage Questions</h5>
+                    <p>Add and manage questions.</p>
+                    <a asp-controller="Admin"
+                       asp-action="ManageQuestions"
+                       class="btn btn-primary">
+                        Manage Questions
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <div class="card">
+                <div class="card-body text-center">
+                    <h5>Manage Categories</h5>
+                    <p>Add and manage categories.</p>
+                    <a asp-controller="Admin"
+                       asp-action="ManageCategories"
+                       class="btn btn-primary">
+                        Manage Categories
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <div class="card">
+                <div class="card-body text-center">
+                    <h5>View Results</h5>
+                    <p>Check student quiz results.</p>
+                    <a asp-controller="Admin"
+                       asp-action="ViewResults"
+                       class="btn btn-primary">
+                        View Results
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
